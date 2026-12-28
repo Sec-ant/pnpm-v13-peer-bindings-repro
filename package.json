@@ -1,0 +1,7 @@
+{
+  "name": "pnpm-v13-peer-bindings-repro",
+  "private": true,
+  "scripts": {
+    "repro": "python3 repro.py \"$npm_execpath\""
+  }
+}
