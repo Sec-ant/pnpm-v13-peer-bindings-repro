@@ -2,7 +2,7 @@
 
 One additional peer on [`top`](packages/top/package.json) raises its expanded description from 4,096 to 4,097 bindings. pnpm can write the graph in v9. Both a fresh v13 install and conversion from v9 fail.
 
-[Reproduce](#reproduce) · [Workaround](#workaround-on-pnpm-12) · [Proposed fix and patch](#proposed-fix)
+On pnpm 12 you can [stay on v9](#workaround-on-pnpm-12) or [try the patch that shortens v13 references](#proposed-fix).
 
 ## Reproduce
 
