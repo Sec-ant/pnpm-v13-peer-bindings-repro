@@ -1,0 +1,9 @@
+{
+  "name": "top",
+  "version": "1.0.0",
+  "private": true,
+  "peerDependencies": {
+    "p11": "*",
+    "base": "*"
+  }
+}

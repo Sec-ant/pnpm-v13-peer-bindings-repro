@@ -1,0 +1,3 @@
+packages: ['host-*']
+lockfile:
+  format: v13

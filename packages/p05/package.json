@@ -1,0 +1,13 @@
+{
+  "name": "p05",
+  "version": "1.0.0",
+  "private": true,
+  "peerDependencies": {
+    "base": "*",
+    "p00": "*",
+    "p01": "*",
+    "p02": "*",
+    "p03": "*",
+    "p04": "*"
+  }
+}

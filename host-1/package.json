@@ -1,0 +1,21 @@
+{
+  "name": "host-1",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "p00": "file:../packages/p00",
+    "p01": "file:../packages/p01",
+    "p02": "file:../packages/p02",
+    "p03": "file:../packages/p03",
+    "p04": "file:../packages/p04",
+    "p05": "file:../packages/p05",
+    "p06": "file:../packages/p06",
+    "p07": "file:../packages/p07",
+    "p08": "file:../packages/p08",
+    "p09": "file:../packages/p09",
+    "p10": "file:../packages/p10",
+    "p11": "file:../packages/p11",
+    "top": "file:../packages/top",
+    "base": "file:../packages/base-1"
+  }
+}
